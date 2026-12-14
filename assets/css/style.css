@@ -1,0 +1,112 @@
+:root{--tim:#5B3A8E;--vang:#D9A441;--teal:#2A7F8E;--nen:#FAF6EE;--nen2:#F2ECE1;--muc:#2B2B2B;--phu:#5A5560;--vien:#E2DBD0;--lilac:#ECDCFF}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--nen);color:var(--muc);font-family:"Instrument Sans","Be Vietnam Pro",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-family:"Playfair Display",serif}
+p{margin:0}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.material-symbols-outlined{display:inline-block;width:1em;height:1em;line-height:1;overflow:hidden;white-space:nowrap;vertical-align:middle}
+.is-hidden{display:none!important}
+
+.hd{position:sticky;top:0;z-index:40;background:var(--nen);border-bottom:1px solid var(--vien)}
+.hd__in{display:flex;align-items:center;justify-content:space-between;height:80px}
+.hd__logo{display:flex;align-items:center;gap:8px}
+.hd__img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.hd__name{display:block;font:600 20px/1 "Playfair Display",serif;color:var(--tim)}
+.hd__sub{font-size:12px;font-weight:600;color:var(--phu)}
+.hd__nav{display:flex;gap:24px}
+.hd__lnk{padding-bottom:4px;border-bottom:2px solid transparent;font-size:14px;font-weight:600}
+.hd__lnk:hover{color:var(--tim)}
+.hd__lnk.is-on{color:var(--tim);border-color:var(--vang)}
+.hd__tg{display:none;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--vien);border-radius:50%;background:#fff;cursor:pointer}
+.hd__menu{display:none;flex-direction:column;gap:12px;padding:16px 24px;border-top:1px solid var(--vien)}
+.hd__menu.is-open{display:flex}
+.hd__menu a{font-size:14px;font-weight:600}
+@media(max-width:767px){.hd__nav{display:none}.hd__tg{display:inline-flex}}
+
+.ban{position:relative;display:flex;align-items:center;min-height:420px;overflow:hidden;background:var(--tim)}
+.ban--lg{min-height:620px}
+.ban__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ban__ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,43,43,.85),rgba(43,43,43,.6),rgba(43,43,43,.3))}
+.ban__in{position:relative;width:100%;padding-top:64px;padding-bottom:64px}
+.ban__box{display:flex;flex-direction:column;align-items:flex-start;gap:16px;max-width:672px}
+.ban__chip{display:inline-flex;align-items:center;gap:4px;padding:6px 14px;border:1px solid var(--vang);border-radius:999px;background:var(--nen);font-size:12px;font-weight:600}
+.ban__chip .material-symbols-outlined{font-size:15px;color:var(--tim)}
+.ban__ttl{font-size:clamp(32px,5vw,56px);line-height:1.15;font-weight:700;color:#fff}
+.ban__txt{max-width:65ch;font-size:18px;line-height:28px;color:var(--nen)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border:0;border-radius:999px;background:var(--vang);color:var(--muc);font:600 14px "Instrument Sans","Be Vietnam Pro",sans-serif;cursor:pointer}
+.btn:hover{opacity:.9}
+
+.sec{padding:64px 0}
+.sec--alt{background:var(--nen2);border-block:1px solid var(--vien)}
+.sec__hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:32px}
+.sec__eye{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tim)}
+.sec__eye::before{content:"";width:32px;height:2px;background:var(--vang)}
+.sec__ttl{font-size:clamp(28px,3vw,36px);line-height:1.25;font-weight:600}
+.sec__txt{max-width:448px;color:var(--phu)}
+.sec__cnt{font-size:14px;font-weight:600;color:var(--tim)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.pill{padding:8px 16px;border:1px solid var(--vien);border-radius:999px;background:#fff;font:600 14px "Instrument Sans","Be Vietnam Pro",sans-serif;cursor:pointer}
+.pill:hover{border-color:var(--tim)}
+.pill.is-on{border-color:var(--tim);background:var(--tim);color:#fff}
+
+.card{display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid var(--vien);border-radius:16px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:transform .25s cubic-bezier(.2,0,0,1)}
+.card:hover{transform:translateY(-4px)}
+.card__pic{aspect-ratio:4/3;overflow:hidden;background:var(--nen2)}
+.card__img{width:100%;height:100%;object-fit:cover;transition:transform .25s cubic-bezier(.2,0,0,1)}
+.card:hover .card__img{transform:scale(1.05)}
+.card__body{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:24px}
+.card__tag{padding:4px 10px;border-radius:999px;background:var(--lilac);color:#280057;font-size:12px;font-weight:600}
+.card__tag--b{background:var(--teal);color:#fff}
+.card__tag--c{background:#D4F7FF;color:#001F25}
+.card__ttl{font-size:20px;line-height:28px;font-weight:600}
+.card__txt{font-size:14px;line-height:20px;color:var(--phu)}
+.card__ft{display:flex;flex-direction:column;gap:6px;padding:12px 24px 24px;border-top:1px solid var(--vien);font-size:14px;color:var(--phu)}
+.card__row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card__ico{display:flex;align-items:flex-start;gap:8px}
+.card__ico .material-symbols-outlined{flex:none;font-size:18px;color:var(--teal)}
+.card__lnk{display:inline-flex;align-items:center;gap:4px;padding:0;border:0;background:none;color:var(--tim);font:600 14px "Instrument Sans","Be Vietnam Pro",sans-serif;cursor:pointer}
+.card__lnk:hover{text-decoration:underline}
+
+.fx{display:grid;gap:32px;align-items:center;padding:32px;border:1px solid var(--vien);border-radius:24px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.fx__img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.fx__box{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+
+.trip{overflow:hidden;border:1px solid var(--vien);border-radius:24px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.trip__side{display:flex;flex-direction:column;justify-content:space-between;background:var(--nen2)}
+.trip__img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.trip__info{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:24px}
+.trip__tag{padding:4px 12px;border-radius:999px;background:var(--tim);color:#fff;font-size:12px;font-weight:600}
+.trip__tag--b{background:var(--teal)}
+.trip__tag--c{background:var(--vang);color:var(--muc)}
+.trip__ttl{font-size:24px;line-height:32px;font-weight:600}
+.trip__main{display:flex;align-items:center;padding:32px}
+.trip__steps{display:flex;flex-direction:column;gap:24px;margin:0;padding:0 0 0 24px;border-left:1px solid var(--vien);list-style:none}
+.trip__step{position:relative;display:flex;flex-direction:column;gap:4px}
+.trip__step::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--tim);box-shadow:0 0 0 4px #fff}
+.trip__step:last-child::before{background:var(--vang)}
+.trip__lbl{font-size:12px;font-weight:600;color:var(--teal)}
+.trip__st{font:600 20px/28px "Playfair Display",serif}
+
+.fm{display:flex;flex-direction:column;gap:24px;max-width:768px;margin:0 auto;padding:32px;border:1px solid var(--vien);border-radius:24px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.fm__row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:767px){.fm__row{grid-template-columns:1fr}}
+.fm__fld{display:flex;flex-direction:column;gap:8px}
+.fm__lbl{font-size:14px;font-weight:600}
+.fm__inp{box-sizing:border-box;width:100%;padding:10px 16px;border:1px solid var(--vien);border-radius:12px;background:var(--nen);color:var(--muc);font:16px "Instrument Sans","Be Vietnam Pro",sans-serif}
+.fm__inp:focus{border-color:var(--tim);outline:2px solid var(--tim)}
+.fm__act{display:flex;justify-content:flex-end}
+
+.ft{padding:32px 0;border-top:1px solid var(--vang);background:var(--tim);color:#fff}
+.ft__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.ft__brand{display:flex;align-items:center;gap:8px;font:600 20px "Playfair Display",serif}
+.ft__img{width:44px;height:44px;border:1px solid var(--vang);border-radius:50%;object-fit:cover}
+.ft__txt{max-width:448px;margin-top:8px;font-size:14px;line-height:20px;color:var(--lilac)}
+.ft__nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px}
+.ft__lnk:hover{color:var(--lilac)}
+.ft__cp{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;color:var(--lilac)}
+.toast{position:fixed;top:96px;right:24px;z-index:50;padding:12px 20px;border:1px solid var(--vang);border-radius:999px;background:var(--tim);color:#fff;font-size:14px;font-weight:600;box-shadow:0 10px 15px rgba(0,0,0,.2)}
+.fx__p{color:var(--phu);line-height:24px}
+.fx__it{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.fx__it .material-symbols-outlined{font-size:22px;color:var(--teal)}
+.card__ft--r{align-items:flex-start;padding-top:12px}
